@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.15, pytest-9.1.1, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/marketing-attribution-multitouch-modeler/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/marketing-attribution-multitouch-modeler
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 12 items
+
+tests/test_attribution.py::test_every_model_returns_a_distribution PASSED [  8%]
+tests/test_attribution.py::test_last_touch_overcredits_lower_funnel PASSED [ 16%]
+tests/test_attribution.py::test_logistic_lift_recovers_the_truth PASSED  [ 25%]
+tests/test_attribution.py::test_logistic_beats_last_touch_and_markov PASSED [ 33%]
+tests/test_attribution.py::test_last_touch_is_the_worst_model PASSED     [ 41%]
+tests/test_generate.py::test_shapes_and_touchpoints PASSED               [ 50%]
+tests/test_generate.py::test_determinism PASSED                          [ 58%]
+tests/test_generate.py::test_true_credit_is_a_distribution PASSED        [ 66%]
+tests/test_generate.py::test_upper_funnel_has_more_true_value PASSED     [ 75%]
+tests/test_generate.py::test_lower_funnel_is_often_the_last_touch PASSED [ 83%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 91%]
+tests/test_runner.py::test_logistic_is_best_and_last_touch_worst PASSED  [100%]
+
+============================== 12 passed in 3.79s ==============================

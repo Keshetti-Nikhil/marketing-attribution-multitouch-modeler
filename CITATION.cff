@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: marketing-attribution-multitouch-modeler
+message: "A multi-touch attribution modeler scoring heuristic and data-driven models against a known causal ground truth."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-07-16"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/marketing-attribution-multitouch-modeler"
